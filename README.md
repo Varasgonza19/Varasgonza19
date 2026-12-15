@@ -59,7 +59,7 @@ Niveles con scroll lateral, mapa cenital de mundos y jefes finales por fases.
 </table>
 
 - [Gestor de películas (Java)](https://github.com/Varasgonza19/cinesa-vila-exam-2026): arquitectura por capas, patrón repositorio y tests JUnit 5.
-- [MarvelApp (Kotlin, Android)](https://github.com/Varasgonza19/MarvelApp-2026): [una línea sobre qué hace].
+- [MarvelApp (Kotlin, Android)](https://github.com/Varasgonza19/MarvelApp-2026): app de listado de superhéroes.
 - [Dinosaurio (Unity 2D)](https://github.com/Varasgonza19/Dinosaurio): juego de saltar y esquivar con dificultad progresiva.
 
 ## Contacto
